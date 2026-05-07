@@ -1,0 +1,92 @@
+[
+  {
+    "id": "book1",
+    "title": "活着",
+    "author": "余华",
+    "summary": "讲述了农民福贵在历史洪流中的悲惨命运，从富家少爷到一无所有，亲人相继离世，却依然坚韧地活着，展现了生命的顽强与苦难的意义。",
+    "date": "2024年3月",
+    "link": "https://item.jd.com/10201816884739.html",
+    "image": "/images/live.png"
+  },
+  {
+    "id": "book2",
+    "title": "三体",
+    "author": "刘慈欣",
+    "summary": "科幻巨著，讲述地球文明与三体文明的首次接触与冲突，探讨宇宙文明的生存法则与黑暗森林理论，展现了宏大的宇宙观和深刻的哲学思考。",
+    "date": "2024年5月",
+    "link": "https://item.jd.com/11757834.html",
+    "image": "/images/threebody.jpg"
+  },
+  {
+    "id": "book3",
+    "title": "人类简史",
+    "author": "尤瓦尔·赫拉利",
+    "summary": "从认知革命、农业革命到科学革命，全面回顾人类历史发展脉络，探讨智人如何从非洲角落的普通物种成为地球主宰，引发对人类未来的深刻思考。",
+    "date": "2024年7月",
+    "link": "https://item.jd.com/14966968.html",
+    "image": "/images/humanhistory.jpg"
+  },
+  {
+    "id": "book4",
+    "title": "高中生物必修二",
+    "author": "新华书店",
+    "summary": "遗传与进化模块，涵盖基因的分离定律、自由组合定律、伴性遗传、DNA分子结构与复制、基因表达等核心生物学知识，是理解生命奥秘的基础。",
+    "date": "2024年1月",
+    "link": "https://item.jd.com/10135173314500.html",
+    "image": "/images/2.jpg"
+  },
+  {
+    "id": "book5",
+    "title": "刑法学讲义",
+    "author": "罗翔",
+    "summary": "罗翔教授的刑法学入门读物，以通俗易懂的方式讲解刑法基本原理，结合大量真实案例，帮助读者理解罪刑法定、正当防卫等法律概念，培养法治思维。",
+    "date": "2024年11月",
+    "link": "https://item.jd.com/10163943377239.html",
+    "image": "/images/law.jpg"
+  },
+  {
+    "id": "book6",
+    "title": "圆圈正义",
+    "author": "罗翔",
+    "summary": "罗翔教授的法律随笔集，探讨正义、法律与人性的深刻关系，通过哲学思辨和现实案例，引导读者思考什么是真正的正义以及如何在不完美的世界中追求正义。",
+    "date": "2023年1月",
+    "link": "https://item.jd.com/10210347347090.html",
+    "image": "/images/circle.jpg"
+  },
+  {
+    "id": "book7",
+    "title": "斗罗大陆第三部",
+    "author": "唐家三少",
+    "summary": "唐家三少的经典玄幻小说，讲述唐三在斗罗大陆的修炼之路，融合武魂、魂环等独特设定，展现热血成长与友情羁绊，是网络文学的里程碑之作。",
+    "date": "2023年3月",
+    "link": "https://item.jd.com/10023054503260.html",
+    "image": "/images/dddl3.jpg"
+  },
+  {
+    "id": "book8",
+    "title": "斗罗大陆2绝世唐门",
+    "author": "唐家三少",
+    "summary": "斗罗大陆系列第二部，讲述霍雨浩在斗罗大陆的冒险故事，延续前作世界观，引入新的武魂体系和魂导器设定，展现新一代魂师的成长历程。",
+    "date": "2023年5月",
+    "link": "https://item.jd.com/10023055432972.html",
+    "image": "/images/dddl2.jpg"
+  },
+  {
+    "id": "book9",
+    "title": "斗罗大陆4终极斗罗",
+    "author": "唐家三少",
+    "summary": "斗罗大陆系列第四部，讲述蓝轩宇在斗罗大陆的传奇故事，融合星际元素与传统武魂设定，展现更加宏大的世界观和精彩的战斗场面。",
+    "date": "2023年7月",
+    "link": "https://item.jd.com/10073382279647.html",
+    "image": "/images/dddl4.jpg"
+  },
+  {
+    "id": "book10",
+    "title": "斗罗大陆5重生唐三",
+    "author": "唐家三少",
+    "summary": "斗罗大陆系列第五部，唐三重生后再次踏上修炼之路，融合前作经典元素与全新设定，为系列粉丝带来更加精彩的冒险故事和情感体验。",
+    "date": "2025年9月",
+    "link": "https://item.jd.com/10040024794951.html",
+    "image": "/images/dddl5.jpg"
+  }
+]

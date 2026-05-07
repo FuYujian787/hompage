@@ -1,0 +1,43 @@
+{
+  "profile": {
+    "name": "傅昱坚",
+    "avatar": "/images/photo.jpg",
+    "introParagraphs": [
+      "傅昱坚，男，2006年1月4日出生，MBTI类型为ENFJ。目前就读于<a href=\"https://www.zju.edu.cn/\" class=\"zju\">浙江大学</a><a href=\"http://www.som.zju.edu.cn/\" class=\"link\">管理学院</a>，医学实/试验班（临床医学八年制）在读，本科专业为信息管理与信息系统。",
+      "深耕肿瘤与代谢疾病临床研究，聚焦疾病分子机制与临床转化，推动基础研究成果向精准诊疗落地。深度参与多项重点科研项目：探索结直肠癌精准早筛技术与生物标志物，解析多囊卵巢综合征与 2 型糖尿病的共病机制及干预靶点，搭建炎症性肠病临床队列并探究疾病进展规律，为临床诊疗提供循证依据。工作之余热爱运动，视健康体魄为高效工作的基础，常参与篮球、羽毛球、乒乓球等球类运动，在协作与竞技中锤炼能力；坚持游泳、健身、跑步，在锻炼中强健体魄、释放压力。同时钟情音乐与美食，以旋律舒缓身心，热衷探索各地风味并亲手烹饪，在生活美好中汲取力量。始终坚信，科研的严谨与生活的热情相融相生，怀执着与热爱方能稳步前行。",
+      "标签：科研小牛马"
+    ],
+    "tags": ["科研小牛马"]
+  },
+  "navLinks": [
+    {"id": "publications", "href": "#publications", "label": "科研经历"},
+    {"id": "experience", "href": "#experience", "label": "个人经历"},
+    {"id": "student-work", "href": "#student-work", "label": "学生工作"},
+    {"id": "book", "href": "#book", "label": "阅读书单"}
+  ],
+  "contacts": [
+    {"type": "email", "href": "mailto:3240104192@zju.edu.cn", "label": "3240104192@zju.edu.cn", "iconClass": "icon1"},
+    {"type": "phone", "href": "tel:18058521616", "label": "18058521616", "iconClass": "icon2"},
+    {"type": "location", "href": "https://cn.bing.com/maps/search?mepi=58~~Embedded~LargeMapLink&ty=18&v=2&sV=1&qpvt=%E6%B5%99%E6%B1%9F%E6%9D%AD%E5%B7%9E&FORM=MIRE&q=%E6%B5%99%E6%B1%9F%E7%9C%81%E6%9D%AD%E5%B7%9E%E5%B8%82&ppois=30.245920181274414_120.2107925415039_%E6%B5%99%E6%B1%9F%E7%9C%81%E6%9D%AD%E5%B7%9E%E5%B8%82_~&cp=p16wn6v0ht8g&lvl=21&style=r", "label": "浙江杭州", "iconClass": "icon3"}
+  ],
+  "news": [
+    {"id": "news1", "date": "2026-03", "text": "参与的多囊卵巢综合征（PCOS）对2型糖尿病（T2DM）影响的meta分析论文投稿中"},
+    {"id": "news2", "date": "2025", "text": "‘预见肠安’项目在浙江省国际大学生创新大赛产业赛道中斩获金奖"},
+    {"id": "news3", "date": "2025", "text": "‘精筛肠安’项目在蒲公英大学生创新创业大赛中荣获铜奖"}
+  ],
+  "awards": [
+    {"id": "award1", "year": "2025", "text": "浙江省国际大学生创新大赛产业赛道金奖"},
+    {"id": "award2", "year": "2025", "text": "蒲公英大学生创新创业大赛铜奖"}
+  ],
+  "experiences": [
+    {"id": "exp1", "period": "2024-至今", "title": "浙江大学管理学院", "description": "医学实/试验班（临床医学八年制）在读，本科专业为信息管理与信息系统"},
+    {"id": "exp2", "period": "2021-2024", "title": "浙江省象山中学", "description": ""},
+    {"id": "exp3", "period": "2018-2021", "title": "浙江师范大学附属大目湾实验学校", "description": ""}
+  ],
+  "studentWork": [
+    {"id": "sw1", "period": "2025-2026", "titles": ["学生促进管理委员会部长", "八年制联合医学会准部长"]},
+    {"id": "sw2", "period": "2024-2025九月", "titles": ["学生促进管理委员会干事", "图书馆助理干事", "八年制联合医学会干事"]}
+  ],
+  "game": {"iframeSrc": "/game.html"},
+  "footerText": "Copyright © 2026. All Rights Reserved."
+}
